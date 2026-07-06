@@ -62,5 +62,5 @@ Before you begin, ensure you have:
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/your-username/weather-app.git
+git clone https://github.com/erummirza/weather-app.git
 cd weather-app
